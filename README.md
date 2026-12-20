@@ -1,7 +1,7 @@
 
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Minahil
 
-### Mathematics Student | Aspiring Data Analyst
+ Mathematics Student | Aspiring Data Analyst | Interested in ML& Business Analytics
 
 I'm an undergraduate Mathematics student with a minor in Computer Science, interested in Data Analytics, Business Analytics, and Machine Learning.
 
