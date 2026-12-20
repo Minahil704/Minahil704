@@ -19,9 +19,8 @@ I enjoy using mathematics and programming to solve real-world problems and disco
 
 ## 📊 Academic Projects
 - AI-Based Perovskite Property Prediction (FYP)
-- Customer Churn Prediction
+- Mall-Customer-Segmentation
 - Bank Marketing Data Analysis
-- Retail Customer Segmentation
 - Numerical Methods Using Python
 ## 📫 Connect With Me
 - LinkedIn:www.linkedin.com/in/minahil7376
