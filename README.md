@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**Minahil704/Minahil704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm [Your Name] 👋
 
-Here are some ideas to get you started:
+### Mathematics Student | Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an undergraduate Mathematics student with a minor in Computer Science, interested in Data Analytics, Business Analytics, and Machine Learning.
+
+I enjoy using mathematics and programming to solve real-world problems and discover insights from data.
+
+## 🎓 Education
+- BS Mathematics
+
+## 💻 Technical Skills
+- Python
+- MS Excel
+- Data Analysis
+- Machine Learning
+- Data Annotation
+- 
+
+## 📊 Academic Projects
+- Customer Churn Prediction
+- Bank Marketing Data Analysis
+- Retail Customer Segmentation
+- Numerical Methods Using Python
+- AI-Based Perovskite Property Prediction
+
+## 📫 Connect With Me
+- LinkedIn:www.linkedin.com/in/minahil7376
+- Email: minahil2867@gmail.com
