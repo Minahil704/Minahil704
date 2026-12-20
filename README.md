@@ -16,15 +16,13 @@ I enjoy using mathematics and programming to solve real-world problems and disco
 - Data Analysis
 - Machine Learning
 - Data Annotation
-- 
 
 ## 📊 Academic Projects
+- AI-Based Perovskite Property Prediction (FYP)
 - Customer Churn Prediction
 - Bank Marketing Data Analysis
 - Retail Customer Segmentation
 - Numerical Methods Using Python
-- AI-Based Perovskite Property Prediction
-
 ## 📫 Connect With Me
 - LinkedIn:www.linkedin.com/in/minahil7376
 - Email: minahil2867@gmail.com
